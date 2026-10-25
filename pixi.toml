@@ -16,7 +16,9 @@ scipy = ">=1.18.1,<2"
 reportlab = ">=5.0.1,<6"
 pillow = ">=12.3.0,<13"
 joblib = ">=1.6.0,<2"
+statsmodels = ">=0.15.0,<0.16"
 
 [tasks]
 checkpoint1 = "python checkpoint1.py"
 checkpoint2 = "python checkpoint2.py"
+checkpoint3 = "python checkpoint3.py"
